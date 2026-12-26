@@ -1,4 +1,4 @@
-<h1 align="center">Hello <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="50">,I'm Arati Sankaliya</h1>
+<h1 align="center">Hello <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="50">, I'm Arati Sankaliya</h1>
 
 <p align="center">
   <a href="https://github.com/AratiSankaliya12">
@@ -132,10 +132,3 @@ Plus **ChromaDB**, which doesn't have a cute icon but quietly remembers everythi
   📫 If you're building something interesting, <a href="https://www.linkedin.com/in/aratisankaliya/"><b>say hi on LinkedIn</b></a>.<br/>
 </p>
 
-<div align="right">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50"/>
-</div>
-
-<div id="header" align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/221352975-94759904-aa4c-4032-a8ab-b546efb9c478.gif" width="300"/>
-</div>
